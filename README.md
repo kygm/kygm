@@ -1,7 +1,7 @@
 - Full-time software developer at Rural Computer Consultants, specializing in cross-platform mobile app and API development
 - Former Computer Programming faculty at St. Cloud Technical and Community College - CMSC2204 (Mobile App Development), CMSC2240 (C# API Development)
+- B.S. in Computer Science from St. Cloud State University (3.86 GPA)
 - A.A.S in Computer Programming from St. Cloud Technical and Community College (3.52 GPA)
-- In progress B.S. in Computer Science from St. Cloud State University (3.81 GPA)
 
   
 - Professional Software Languages: C#, Python, C++, C, Typescript/Javascript
